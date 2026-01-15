@@ -6,18 +6,16 @@ const Hero = () => {
     <section className="min-h-screen flex items-center justify-center px-6 md:px-12 lg:px-24">
       <div className="max-w-4xl w-full animate-fade-in">
         <p className="font-mono text-primary mb-5 text-sm md:text-base">
-          Bonjour, je suis
+          Bonjour, je suis 
         </p>
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-foreground mb-4">
-          Votre Nom.
+          Abderrahmane Labied.
         </h1>
         <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold text-muted-foreground mb-8">
-          Je crée des expériences digitales.
+          Voici mon E-PortFolio.
         </h2>
         <p className="text-muted-foreground text-base md:text-lg max-w-2xl mb-12 leading-relaxed">
-          Je suis un développeur full-stack spécialisé dans la création d'applications 
-          web exceptionnelles. Actuellement, je me concentre sur la création de produits 
-          accessibles et centrés sur l'humain.
+          Je suis étudiant en dernière année de génie informatique à l’UIR, spécialisé en génie logiciel, curieux, rigoureux et motivé, je recherche un stage PFE pour mettre en pratique mes compétences.
         </p>
         
         <div className="flex gap-4 mb-12">
@@ -49,8 +47,8 @@ const Hero = () => {
             <Linkedin className="w-6 h-6" />
           </a>
           <a
-            href="mailto:contact@example.com"
-            className="text-muted-foreground hover:text-primary transition-smooth hover:-translate-y-1"
+            href="mailto:abderrahmanelabied1@gmail.com"
+            className="tex-muted-foreground hover:text-primary transition-smooth hover:-translate-y-1"
           >
             <Mail className="w-6 h-6" />
           </a>

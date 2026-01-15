@@ -3,29 +3,32 @@ import { Card } from "./ui/card";
 
 const projects = [
   {
-    title: "Application de Streaming Spotify",
-    description: "Une application web qui permet aux utilisateurs de visualiser leurs statistiques Spotify, leurs playlists et leurs artistes préférés. Inclut également des recommandations personnalisées.",
-    tech: ["React", "Node.js", "Spotify API", "Express"],
-    github: "https://github.com",
-    external: "https://example.com",
-    image: "https://images.unsplash.com/photo-1611339555312-e607c8352fd7?w=600&h=400&fit=crop"
+    title: "Application de Covoiturage",
+    description:
+      "Plateforme de covoiturage composée d’une application web pour l’administration et d’applications mobiles pour les conducteurs et les clients. Permet la gestion des trajets, des réservations et du paiement, avec une architecture connectée via API REST.",
+    tech: ["Spring Boot", "React.js", "React Native", "MySQL"],
+    github: "https://github.com/abderrahmane/covoiturage",
+    external: "https://example.com/covoiturage",
+    image: "/covoiturage.jpg", // Mets ton image dans public/covoiturage.jpg
   },
   {
-    title: "Plateforme E-commerce",
-    description: "Plateforme e-commerce complète avec panier d'achat, paiement, gestion des commandes et tableau de bord administrateur.",
-    tech: ["Next.js", "TypeScript", "Stripe", "PostgreSQL"],
-    github: "https://github.com",
-    external: "https://example.com",
-    image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=600&h=400&fit=crop"
+    title: "Site de Location de Véhicules",
+    description:
+      "Développement d’un site complet de location de véhicules avec gestion des véhicules, des réservations, du paiement et d’un tableau de bord administrateur. Architecture client-serveur avec une communication fluide entre le backend et le frontend.",
+    tech: ["Spring Boot", "React.js", "MySQL"],
+    github: "https://github.com/abderrahmane/location-vehicules",
+    external: "https://example.com/location",
+    image: "/location.png", // Image dans public/location.jpg
   },
   {
     title: "Application de Gestion de Tâches",
-    description: "Application collaborative de gestion de tâches avec fonctionnalités en temps réel, calendrier intégré et notifications.",
-    tech: ["React", "Firebase", "Tailwind CSS", "TypeScript"],
-    github: "https://github.com",
-    external: "https://example.com",
-    image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop"
-  }
+    description:
+      "Application mobile intuitive pour la gestion des tâches quotidiennes avec ajout, modification, suppression et synchronisation en temps réel grâce à Firebase. Interface moderne et fluide développée avec React Native.",
+    tech: ["React Native", "Firebase"],
+    github: "https://github.com/abderrahmane/gestion-taches",
+    external: "https://example.com/gestion-taches",
+    image: "/tasks.jpg", // Image dans public/tasks.jpg
+  },
 ];
 
 const Work = () => {
@@ -46,6 +49,7 @@ const Work = () => {
                 idx % 2 === 1 ? "md:text-right" : ""
               }`}
             >
+              {/* Image du projet */}
               <div
                 className={`md:col-span-7 relative group ${
                   idx % 2 === 1 ? "md:col-start-6" : ""
@@ -61,18 +65,19 @@ const Work = () => {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-auto"
+                    className="w-full h-auto object-cover rounded-lg shadow-md"
                   />
                 </a>
               </div>
 
+              {/* Description du projet */}
               <div
                 className={`md:col-span-6 ${
                   idx % 2 === 1 ? "md:col-start-1 md:row-start-1" : "md:col-start-7"
                 }`}
               >
                 <p className="font-mono text-primary text-sm mb-2">
-                  Projet Featured
+                  Projet Développé
                 </p>
                 <h3 className="text-2xl font-bold text-foreground mb-4 hover:text-primary transition-smooth">
                   <a href={project.external} target="_blank" rel="noopener noreferrer">
